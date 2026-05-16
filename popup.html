@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Generator</title>
+  <style>
+    body {
+      width: 320px;
+      padding: 12px;
+      font-family: Arial;
+    }
+
+    textarea {
+      width: 100%;
+      height: 80px;
+      margin: 10px 0;
+      resize: none;
+    }
+
+    button {
+      width: 100%;
+      margin: 4px 0;
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    #qrcode {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 12px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- <button id="currentPageBtn">Generate QR for Current Page</button> -->
+
+  <textarea
+    id="customText"
+    placeholder="Paste text, URL, notes..."
+  ></textarea>
+
+  <!-- <button id="customTextBtn">Generate QR for Text</button> -->
+
+  <div id="qrcode"></div>
+
+  <script src="qrcode.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
